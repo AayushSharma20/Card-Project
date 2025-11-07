@@ -1,0 +1,9 @@
+React is library which made by meta.
+It work on the component based architutre.
+
+
+
+Fragments in react are the empty tags which is used to contain the things.
+
+What is Prop Drilling?
+Sending Data from parent to child and data always go from up to down side.
